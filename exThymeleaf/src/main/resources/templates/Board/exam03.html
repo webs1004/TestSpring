@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h2> 변수 사용 exam03.html </h3>
+	<hr>
+	번호 : <span th:text="${boardDTO.idx}"></span><br>
+	이름 : <span th:text="${boardDTO.name}"></span><br>
+	제목 : <span th:text="${boardDTO.subject}"></span><br>
+	내용 : <span th:text="${boardDTO.contents}"></span><br>
+	<hr>
+	<b th:object="${boardDTO}">
+		번호 : <span th:text="*{idx}"></span><br>
+		이름 : <span th:text="*{name}"></span><br>
+		제목 : <span th:text="*{subject}"></span><br>
+		내용 : <span th:text="*{contents}"></span><br>	
+	</b>
+</body>
+</html>

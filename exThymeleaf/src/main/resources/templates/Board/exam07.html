@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	반복문<br>
+	전체 카운트 : <b th:text="${#lists.size(list)}"></b><br>
+	<table border=1 width=400>
+		<tr>
+			<td>번호</td><td>이름</td>
+		</tr>
+	
+		<tr th:each="dto : ${list}">
+			<td th:text="${dto.idx}"></td><td th:text="${dto.name}"></td>
+		</tr>
+	
+	</table>
+</body>
+</html>

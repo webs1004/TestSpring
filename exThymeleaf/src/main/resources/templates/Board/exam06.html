@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	switch<br>
+	<div th:switch="${score}">
+		<span th:text="수" th:case="100"></span>
+		<span th:text="우" th:case="90"></span>
+		<span th:text="미" th:case="80"></span>
+		<span th:text="양" th:case="70"></span>
+		<span th:text="가" th:case="*"></span>
+	
+	</div>
+</body>
+</html>

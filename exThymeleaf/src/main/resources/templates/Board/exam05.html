@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	관계연산자 : >, >=, <, <= (gt, ge, lt, le), ==(eq), !=(ne) <br>
+	문자열 == : <span th:text="${id=='user'}"></span><br>
+	숫자 크기 > : <span th:text="${score > 90}"></span><br>
+	숫자 크기 lt : <span th:text="${score lt 90}"></span><br>
+	
+	조건 연산 : if(참), unless(거짓) ==> if ~ else <br>
+	if : <span th:if="${gender}">남자</span><br>
+	if : <span th:if="${gender==true}">남자</span><br>
+	if : <span th:text="남자" th:if="${gender==true}"></span><br>
+	unless : <span th:unless="${gender==false}">남자</span><br>
+	
+	
+</body>
+</html>

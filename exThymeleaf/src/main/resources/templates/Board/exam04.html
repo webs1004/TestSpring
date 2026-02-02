@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	문자열 결합 <br>
+	아이디 : <span th:text="${id}"></span><br>
+	아이디 + 이름 : <span th:text="${id} + ${name}"></span><br>
+	아이디 + 이름 : <span th:text="${id} + ' : ' + ${name}"></span><br>
+	<hr>
+	문자 대체<br>
+	<span th:text="|아이디 : ${id} 이름은 ${name} 성별은 ${gender}|"></span>
+	<hr>
+	연산<br>
+	(+) : <span th:text="${score + 10}"></span><br>
+	(-) : <span th:text="${score - 10}"></span><br>
+	(*) : <span th:text="${score * 10}"></span><br>
+	(/) : <span th:text="${score / 10}"></span><br>
+	(%) : <span th:text="${score % 10}"></span><br>
+	<hr>
+	논리연산<br>
+	(and, or, not(!)) : <br>
+	and : <span th:text="${score>=80 and score<=90}"></span> <br>
+	or : <span th:text="${score>=80 or score<90}"></span> <br>
+	not : <span th:text="not(${score>=80})"></span> <br>
+	not(!) : <span th:text="!(${score>=80})"></span> <br>
+	
+	
+</body>
+</html>
